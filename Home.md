@@ -32,3 +32,6 @@ Todos: Documentación del proyecto. Relatar su parte.
 - Limitaciones: Pablo
 - Objetivos calidad: Sandra
 - Stakeholders: Yeray
+
+Decisiones:
+Crear una documentación en el github y empezar a investigar.
