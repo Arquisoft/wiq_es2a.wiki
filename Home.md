@@ -8,19 +8,27 @@ Laboratorio 1 reunión.
 
 Tareas:
 
-- Ejecutar proyecto de github
+- Ejecutar proyecto de github.
 - Hacer el despliegue en Azure.
-- Hacer Base de datos: MondoDB.
+- Hacer Base de datos: MongoDB.
 - Como funciona el login de usuarios.
 - Escribir documentacion en HTML.
 - Queries en WikiData.
 - Prototipo de página web.
-- Conectarse a WikiData y hacer queries.
 - Plantear preguntas con las queries.
 - Sacar las respuestas.
 - Lógica de aplicación.
 
+Reparto 1º semana:
 
+- Sandra: Queries en WikiData.
+- Pablo: Hacer despliegue en Azure.
+- Yeray: Estructurar Base de datos MongoDB
+- Laura: Ejecutar proyecto de github
 
+Todos: Documentación del proyecto. Relatar su parte.
 
-
+- Requisitos: Laura
+- Limitaciones: Pablo
+- Objetivos calidad: Sandra
+- Stakeholders: Yeray
