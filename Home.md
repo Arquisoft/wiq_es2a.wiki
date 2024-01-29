@@ -5,4 +5,8 @@ Laura Cordero Castrillo UO275955
 Sandra García Morán UO283182
 Yeray Rodríguez Granda UO284247
 Laboratorio 1 reunión.
+Despliegue: Azure
+Base de datos: MondoDB
+
+
 
