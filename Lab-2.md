@@ -2,10 +2,11 @@ Fecha: 05/02/2024
 
 Participantes:
 
-Pablo López Tamargo UO287694
-Laura Cordero Castrillo UO275955
-Sandra García Morán UO283182
-Yeray Rodríguez Granda UO284247
+- Pablo López Tamargo UO287694
+- Laura Cordero Castrillo UO275955
+- Sandra García Morán UO283182
+- Yeray Rodríguez Granda UO284247
+
 Laboratorio 2º reunión.
 
 Tareas:
