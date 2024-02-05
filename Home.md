@@ -1,4 +1,4 @@
-Fecha: 29/01/2024\n
+Fecha: 29/01/2024
 
 Participantes:
 - Pablo López Tamargo UO287694
