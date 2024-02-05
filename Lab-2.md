@@ -18,9 +18,9 @@ Completar más la documentación. En concreto los documentos:
 
 Reparto 2º semana:
 
-Sandra: 
-Pablo: 
-Yeray: 
-Laura: 
+- Sandra: 
+- Pablo: 
+- Yeray: 
+- Laura: 
 
 Decisiones:
