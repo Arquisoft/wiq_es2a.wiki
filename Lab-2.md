@@ -18,9 +18,14 @@ Completar más la documentación. En concreto los documentos:
 
 Reparto 2º semana:
 
-- Sandra: 
-- Pablo: 
-- Yeray: 
-- Laura: 
+- Sandra: 06_runtime_view
+- Pablo: 05_building_block_view
+- Yeray: 04_solution_strategy
+- Laura: 03_system_scope_and_context
 
-Decisiones:
+Resumen de la reunión: 
+- Crear prototipos
+- Clarificar el juego
+- Crear issues
+- Diseño básico de la base de datos
+- Formato de las preguntas y como hacer las queries con WikiData
