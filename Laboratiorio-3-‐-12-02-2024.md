@@ -1,6 +1,6 @@
-## Laboratorio 2º reunión.
+## Laboratorio 3º reunión.
 
-### Fecha: 05/02/2024
+### Fecha: 12/02/2024
 
 ### Participantes:
 
