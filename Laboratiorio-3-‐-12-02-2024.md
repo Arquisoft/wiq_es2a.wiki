@@ -18,10 +18,11 @@ Completar más la documentación. En concreto los documentos:
 
 
 ### Reparto 2º semana:
-- **Sandra:** 10_quality_requirements
-- **Pablo:** 09_architecture_decisions & 11_technical_risks
-- **Yeray:** 08_concept
-- **Laura:** 07_deployment_view
+- **Sandra:** 10_quality_requirements.
+- **Pablo:** 09_architecture_decisions & 11_technical_risks.
+- **Yeray:** 08_concept.
+- **Laura:** 07_deployment_view.
 
 ### Resumen de la reunión: 
-- Se ha decidido usar React y Node.js
+- Se ha decidido usar React y Node.js.
+- El glosario se rellenará entre todos.
