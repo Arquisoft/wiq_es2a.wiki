@@ -18,7 +18,7 @@ Completar más la documentación. En concreto los documentos:
 
 
 ### Reparto 2º semana:
-- **Sandra:**
+- **Sandra:** 10_quality_requirements
 - **Pablo:**
 - **Yeray:** 
 - **Laura:** 
