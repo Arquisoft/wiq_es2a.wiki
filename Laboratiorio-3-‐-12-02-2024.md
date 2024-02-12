@@ -12,9 +12,9 @@
 ### Tareas a realizar:
 Completar más la documentación. En concreto los documentos:
 - 07_deployment_view
-- 08_concepts & 09_architecture_decisions
+- 08_concept
 - 10_quality_requirements
-- 11_technical_risks & 12_glossary
+- 09_architecture_decisions & 11_technical_risks
 
 
 ### Reparto 2º semana:
