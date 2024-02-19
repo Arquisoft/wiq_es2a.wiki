@@ -24,7 +24,7 @@
 - WikiData: Generar preguntas e investigación.
 - Documento 6.
 
-### Reparto 2º semana:
+### Reparto 4º semana:
 - **Sandra:** Documento 10. Documento 6. Interfaz de usuario. WikiData.
 - **Pablo:** Documento 12. Base de datos. Investigar Node.js
 - **Yeray:** Documento 8. Interfaz de usuario. Generar preguntas. WikiData.
