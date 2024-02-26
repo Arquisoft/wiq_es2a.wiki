@@ -1,6 +1,6 @@
 ## Laboratorio 4º reunión.
 
-### Fecha: 19/02/2024
+### Fecha: 26/02/2024
 
 ### Participantes:
 
