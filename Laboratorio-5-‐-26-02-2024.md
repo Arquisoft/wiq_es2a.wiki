@@ -15,7 +15,7 @@
 - Introducir el modelo de datos.
 
 ### Reparto 5º semana:
-- **Sandra:**Interfaz de usuario. Generar preguntas con wikidata.
+- **Sandra:** Interfaz de usuario. Generar preguntas con wikidata.
 - **Pablo:** Base de datos. Generar preguntas con wikidata.
 - **Yeray:** Interfaz de usuario. Generar preguntas con wikidata.
 - **Laura:** Base de datos.
