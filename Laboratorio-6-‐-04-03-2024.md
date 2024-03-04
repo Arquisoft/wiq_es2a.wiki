@@ -14,10 +14,7 @@
 - WikiData: Generar preguntas e investigación.
 
 ### Reparto 6º semana:
-- **Sandra:** Documento 10. Documento 6. Interfaz de usuario. WikiData.
-- **Pablo:** Documento 12. Base de datos. Investigar Node.js
-- **Yeray:** Documento 8. Interfaz de usuario. Generar preguntas. WikiData.
-- **Laura:** Poner todo en español. Documento 1. Base de datos. Investigar Node.js
+Trabajar en grupo
 
 ### Resumen de la reunión: 
 Reparto de tareas necesarias para hacer un prototipo funcional. Conseguir que funcione la base de datos. 
