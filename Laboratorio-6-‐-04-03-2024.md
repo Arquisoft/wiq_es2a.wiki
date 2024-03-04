@@ -13,7 +13,7 @@
 - Crear interfaz de usuario (con React): Pantalla con botón para Jugar, y la pantalla de juego. 
 - WikiData: Generar preguntas e investigación.
 
-### Reparto 4º semana:
+### Reparto 6º semana:
 - **Sandra:** Documento 10. Documento 6. Interfaz de usuario. WikiData.
 - **Pablo:** Documento 12. Base de datos. Investigar Node.js
 - **Yeray:** Documento 8. Interfaz de usuario. Generar preguntas. WikiData.
