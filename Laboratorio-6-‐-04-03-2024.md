@@ -1,4 +1,4 @@
-## Laboratorio 4º reunión.
+## Laboratorio 6º reunión.
 
 ### Fecha: 19/02/2024
 
