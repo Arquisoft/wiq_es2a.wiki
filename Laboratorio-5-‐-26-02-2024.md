@@ -14,7 +14,7 @@
 - Seguir aprendiendo React.
 - Introducir el modelo de datos.
 
-### Reparto 4º semana:
+### Reparto 5º semana:
 - **Sandra:**Interfaz de usuario. Generar preguntas con wikidata.
 - **Pablo:** Base de datos. Generar preguntas con wikidata.
 - **Yeray:** Interfaz de usuario. Generar preguntas con wikidata.
