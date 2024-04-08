@@ -7,7 +7,7 @@
 - Sandra García Morán - UO283182
 
 ### Tareas a realizar:
-- Realizar API
+- Realizar APIs
 - Validación de formularios (login/logout) y nº preguntas
 - Relevancia en consultas Wikidata
 - Pruebas e2e y de carga
