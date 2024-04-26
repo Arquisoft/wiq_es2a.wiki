@@ -1,6 +1,6 @@
-## Laboratorio 10º reunión.
+## Laboratorio 11º reunión.
 
-### Fecha: 08/04/2024
+### Fecha: 15/04/2024
 
 ### Participantes:
 - Laura Cordero Castrillo - UO275955
