@@ -17,6 +17,3 @@
 
 ### Reparto 9º semana:
 Trabajar en grupo.
-
-### Resumen de la reunión: 
-- 
